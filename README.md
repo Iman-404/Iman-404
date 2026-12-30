@@ -4,16 +4,17 @@ Web Developer | Full-Stack Development | Digital Product Builder
 
 I'm a web developer passionate about building modern, responsive, and practical digital products.
 
-I started programming at 17 and have worked on educational platforms, management systems, and e-commerce projects.
+I started programming at 17 and have worked on educational platforms, management systems, business websites, and e-commerce projects.
 
 🚀 About Me
 
 - Founder and Developer of Ryra Academy
 - Independent Web Developer
-- Interested in software engineering and digital product development
-- Experienced in building real-world web applications
+- Digital Product Builder
+- Interested in software engineering and modern web technologies
+- Experienced in developing real-world web projects
 
-💻 Technologies
+💻 Technical Skills
 
 - HTML5 & CSS3
 - JavaScript
@@ -23,29 +24,40 @@ I started programming at 17 and have worked on educational platforms, management
 - WordPress
 - Responsive Web Design
 - API Development
+- UI Implementation
 
 🌐 Featured Projects
 
-Ryra Academy — Educational Platform
+01. Ryra Academy — Educational Platform
 https://ryraacademy.ir
 
-Renas Academy — Counseling Management System
-https://renasacademy.ir
+02. Roj Offroad — Website
+https://rojoffroad.ir
 
-Tizino — Gamified Educational Platform
+03. Tizino — Gamified Educational Platform
 
-Niazmal — E-commerce Platform
+04. Niazmal — E-commerce Platform
 https://niazmal.ir
 
-🏆 Certifications
+05. Mama Ali Doost — Website
+https://mamaalidoost.com
 
-- freeCodeCamp — Responsive Web Design
-- Iranian Technical and Vocational Training Organization — Web Development (93/100)
+06. HSNZDE — Website
+https://hsnzde.com
+
+07. Panelora — Web Platform
+https://panelora.ir
+
+🏆 Certifications & Achievements
+
+- freeCodeCamp — Responsive Web Design Certification
+- Technical and Vocational Training Organization of Iran — Web Development Certificate (93/100)
 
 📬 Contact
 
-- Website: https://ImZx.ir
+- Portfolio: https://ImZx.ir
 - Email: imanmarami404@gmail.com
+- Instagram: https://instagram.com/iman_4_0_4
 
 ---
 
