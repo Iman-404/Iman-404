@@ -57,6 +57,7 @@ https://panelora.ir
 
 - Portfolio: https://ImZx.ir
 - Email: imanmarami404@gmail.com
+- Telegram: https://t.me/I_m_4_0_4
 - Instagram: https://instagram.com/iman_4_0_4
 
 ---
